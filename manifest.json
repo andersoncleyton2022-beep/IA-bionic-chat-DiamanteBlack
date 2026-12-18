@@ -1,0 +1,13 @@
+{
+  "name": "DiamanteBlack Bionic",
+  "short_name": "DiamanteBot",
+  "description": "Chat DiamanteBot com memória, voz e agentes",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#04181d",
+  "theme_color": "#062a30",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

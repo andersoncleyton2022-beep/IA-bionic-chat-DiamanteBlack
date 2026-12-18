@@ -1,0 +1,34 @@
+DIAMANTEBLACK BIONIC v3.0
+=========================
+
+COMO ATIVAR
+1. Abra o arquivo index.html no navegador (ou publique a pasta no
+   GitHub Pages / Render como site estatico).
+2. Crie sua conta ou faca login.
+3. Toque na engrenagem de Configuracoes.
+4. Cole a CHAVE DE API ATUAL do seu painel DiamanteBot.
+   (A chave antiga que estava no codigo foi recusada pelo servidor
+   com erro 401, por isso ela foi retirada desta versao.)
+5. Toque em "Salvar e testar". Se aparecer "Ativo!", esta pronto.
+
+O QUE MELHOROU
+- Visual novo turquesa/diamante, mais bonito no celular e no PC
+- Conversa fica salva e volta quando voce abre de novo
+- Login lembrado (nao precisa entrar toda hora) + botao Sair
+- Tela de boas-vindas com sugestoes para comecar
+- Agentes prontos: Programador, Professor, Criativo e Resumidor
+- Memoria de verdade: escreva "lembre que..." para ensinar,
+  envie arquivos pelo clipe e veja/apague itens nas Configuracoes
+- Arquivos grandes sao divididos em partes na memoria
+- Horario nas mensagens, copiar, ouvir e formatacao melhor
+  (listas, negrito, links e blocos de codigo)
+- Erros explicados em portugues, com o passo para resolver
+- Instalavel como aplicativo (manifest + service worker + icone)
+- Chave de API configuravel na tela, salva so no aparelho
+
+ARQUIVOS
+- index.html ..... o aplicativo inteiro
+- manifest.json .. dados do app instalavel
+- sw.js .......... funcionamento offline basico
+- icon.svg ....... icone do DiamanteBot
+- LEIA-ME.txt .... este arquivo
